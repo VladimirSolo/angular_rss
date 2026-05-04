@@ -1,0 +1,32 @@
+<div class="details">
+  @if (film(); as f) {
+    <div class="details__card">
+      <img [src]="f.poster" [alt]="f.title" class="details__poster" />
+      <div class="details__info">
+        <h1 class="details__title">{{ f.title }}</h1>
+        <div class="details__meta">
+          <span class="details__badge">{{ f.year }}</span>
+          <span class="details__badge">{{ f.genre }}</span>
+          <span class="details__badge details__badge--gold">★ {{ f.rating }}</span>
+          <span class="details__badge">{{ f.duration | duration }}</span>
+        </div>
+        <p class="details__desc">{{ f.description }}</p>
+        <div class="details__actions">
+          <button
+            class="btn-fav"
+            [class.active]="f.favorite"
+            (click)="toggleFavorite(f.id)"
+          >
+            {{ f.favorite ? '♥ In favorites' : '♡ Add to favorites' }}
+          </button>
+          <a routerLink="/" class="btn-back">← Back to catalog</a>
+        </div>
+      </div>
+    </div>
+  } @else {
+    <div class="details__not-found">
+      <p>Film not found</p>
+      <a routerLink="/" class="btn-back">← Back to catalog</a>
+    </div>
+  }
+</div>
