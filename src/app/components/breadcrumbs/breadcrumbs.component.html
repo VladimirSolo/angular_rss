@@ -1,0 +1,12 @@
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <div class="breadcrumbs__inner">
+    @for (crumb of breadcrumbService.crumbs(); track crumb.label; let last = $last) {
+      @if (!last) {
+        <a [routerLink]="crumb.path" class="breadcrumbs__link">{{ crumb.label }}</a>
+        <span class="breadcrumbs__sep" aria-hidden="true">&rsaquo;</span>
+      } @else {
+        <span class="breadcrumbs__current" aria-current="page">{{ crumb.label }}</span>
+      }
+    }
+  </div>
+</nav>

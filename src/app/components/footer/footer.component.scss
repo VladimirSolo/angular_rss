@@ -1,0 +1,26 @@
+.footer {
+  background: #16213e;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: auto;
+}
+
+.footer__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #8a8a9a;
+  font-size: 0.875rem;
+}
+
+.footer__link {
+  color: #ffd700;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.footer__link:hover {
+  opacity: 0.8;
+}
