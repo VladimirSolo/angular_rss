@@ -1,0 +1,50 @@
+.about {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+.about__title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #eaeaea;
+  margin-bottom: 1.25rem;
+}
+
+.about__desc {
+  color: #c0c0d0;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.about__features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.about__features li::before {
+  content: '✦ ';
+  color: #ffd700;
+}
+
+.about__features li {
+  color: #a0a0b0;
+}
+
+.about__link {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  color: #ffd700;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.about__link:hover {
+  background: rgba(255, 215, 0, 0.08);
+}
