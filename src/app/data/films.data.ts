@@ -1,0 +1,148 @@
+import { Film } from '../models/film.model';
+
+export const FILMS: Film[] = [
+  {
+    id: 1,
+    title: 'The Shawshank Redemption',
+    year: 1994,
+    genre: 'Drama',
+    rating: 9.3,
+    duration: 142,
+    description:
+      'Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.',
+    poster: 'https://placehold.co/300x450/1a1a2e/ffd700?text=Shawshank',
+    favorite: false,
+  },
+  {
+    id: 2,
+    title: 'The Godfather',
+    year: 1972,
+    genre: 'Crime / Drama',
+    rating: 9.2,
+    duration: 175,
+    description:
+      'The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.',
+    poster: 'https://placehold.co/300x450/16213e/ffd700?text=Godfather',
+    favorite: false,
+  },
+  {
+    id: 3,
+    title: 'The Dark Knight',
+    year: 2008,
+    genre: 'Action / Crime',
+    rating: 9.0,
+    duration: 152,
+    description:
+      'When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.',
+    poster: 'https://placehold.co/300x450/0d0d1a/e94560?text=Dark+Knight',
+    favorite: false,
+  },
+  {
+    id: 4,
+    title: 'Pulp Fiction',
+    year: 1994,
+    genre: 'Crime / Drama',
+    rating: 8.9,
+    duration: 154,
+    description:
+      'The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.',
+    poster: 'https://placehold.co/300x450/2d1b69/ffd700?text=Pulp+Fiction',
+    favorite: false,
+  },
+  {
+    id: 5,
+    title: 'Forrest Gump',
+    year: 1994,
+    genre: 'Drama / Romance',
+    rating: 8.8,
+    duration: 142,
+    description:
+      'The presidencies of Kennedy and Johnson, the Vietnam War, the Watergate scandal and other historical events unfold from the perspective of an Alabama man with an IQ of 75.',
+    poster: 'https://placehold.co/300x450/1a3a2e/ffd700?text=Forrest+Gump',
+    favorite: false,
+  },
+  {
+    id: 6,
+    title: 'Inception',
+    year: 2010,
+    genre: 'Action / Sci-Fi',
+    rating: 8.8,
+    duration: 148,
+    description:
+      'A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.',
+    poster: 'https://placehold.co/300x450/0a1628/4a9eff?text=Inception',
+    favorite: false,
+  },
+  {
+    id: 7,
+    title: 'The Matrix',
+    year: 1999,
+    genre: 'Action / Sci-Fi',
+    rating: 8.7,
+    duration: 136,
+    description:
+      'A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.',
+    poster: 'https://placehold.co/300x450/001a00/00ff41?text=The+Matrix',
+    favorite: false,
+  },
+  {
+    id: 8,
+    title: 'Goodfellas',
+    year: 1990,
+    genre: 'Biography / Crime',
+    rating: 8.7,
+    duration: 146,
+    description:
+      'The story of Henry Hill and his life in the mob, covering his relationship with his wife Karen Hill and his mob partners Jimmy Conway and Tommy DeVito.',
+    poster: 'https://placehold.co/300x450/2a1a0a/ffd700?text=Goodfellas',
+    favorite: false,
+  },
+  {
+    id: 9,
+    title: 'Interstellar',
+    year: 2014,
+    genre: 'Adventure / Drama',
+    rating: 8.7,
+    duration: 169,
+    description:
+      "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+    poster: 'https://placehold.co/300x450/050514/4a9eff?text=Interstellar',
+    favorite: false,
+  },
+  {
+    id: 10,
+    title: 'Fight Club',
+    year: 1999,
+    genre: 'Drama / Thriller',
+    rating: 8.8,
+    duration: 139,
+    description:
+      'An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into an anarchist organization.',
+    poster: 'https://placehold.co/300x450/1a0a0a/e94560?text=Fight+Club',
+    favorite: false,
+  },
+  {
+    id: 11,
+    title: "Schindler's List",
+    year: 1993,
+    genre: 'Biography / Drama',
+    rating: 9.0,
+    duration: 195,
+    description:
+      'In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis.',
+    poster: 'https://placehold.co/300x450/1a1a1a/ffffff?text=Schindler',
+    favorite: false,
+  },
+  {
+    id: 12,
+    title: 'The Lord of the Rings: The Fellowship of the Ring',
+    year: 2001,
+    genre: 'Adventure / Fantasy',
+    rating: 8.8,
+    duration: 178,
+    description:
+      'A meek Hobbit from the Shire and eight companions set out on a journey to destroy the powerful One Ring and save Middle-earth from the Dark Lord Sauron.',
+    poster: 'https://placehold.co/300x450/1a2e0a/a0d060?text=LOTR',
+    favorite: false,
+  },
+];
