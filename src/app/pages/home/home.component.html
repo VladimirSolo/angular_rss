@@ -1,0 +1,26 @@
+<div class="home">
+  <div class="home__search-wrapper">
+    <input
+      type="search"
+      class="home__search"
+      placeholder="Search films by title..."
+      [value]="searchQuery()"
+      (input)="onSearch($event)"
+      appAutofocus
+    />
+  </div>
+
+  @if (filteredFilms().length > 0) {
+    <div class="home__grid">
+      @for (film of filteredFilms(); track film.id) {
+        <app-film-card [film]="film" (favoriteToggle)="onFavoriteToggle($event)" />
+      }
+    </div>
+  } @else {
+    <div class="home__empty">
+      <p class="home__empty-icon">🎞️</p>
+      <p>Nothing found</p>
+      <p class="home__empty-hint">Try a different search query</p>
+    </div>
+  }
+</div>
